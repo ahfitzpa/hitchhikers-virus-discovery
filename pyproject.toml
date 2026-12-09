@@ -1,6 +1,6 @@
 [project]
 name = "hitchhikers-virus-discovery"
-version = "1.0.0"
+version = "1.0.1"
 description = "Modular Snakemake workflows for Serratus/Logan SRA virus discovery (Phase 1) and viral assembly, taxonomy, and annotation (Phase 2)"
 readme = "README.md"
 license = { text = "GPL-3.0-or-later" }

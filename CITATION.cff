@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Fitzpatrick
     given-names: Amy H.
+    orcid: "https://orcid.org/0000-0002-1883-0489"
     affiliation: "School of Veterinary Medicine, University College Dublin, Ireland"
   - family-names: Babaian
     given-names: Artem
@@ -12,8 +13,10 @@ authors:
   - family-names: Fletcher
     given-names: Nicola F.
     affiliation: "School of Veterinary Medicine, University College Dublin, Ireland"
+version: "1.0.1"
+date-released: "2026-12-09"
 repository-code: "https://github.com/ahfitzpa/hitchhikers-virus-discovery"
-license: GPL-3.0
+license: GPL-3.0-or-later
 keywords:
   - virus discovery
   - RNA viruses
